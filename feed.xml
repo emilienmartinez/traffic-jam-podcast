@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Traffic Jam</title>
+    <link>https://emilienmartinez.github.io/traffic-jam-podcast</link>
+    <description>Traffic Jam, c'est l'actualité de la technologie et de l'intelligence artificielle, sans bouchon : chaque jour, Émilien présente l'essentiel en sept à huit minutes et explique ce qu'il faut savoir pour le comprendre. Puces, cybersécurité, robots, grandes entreprises et idées nouvelles : chaque information cite sa source, avec le lien dans la description. Le texte et la voix sont produits par intelligence artificielle ; la voix d'Émilien est clonée à partir de la sienne, avec son accord.</description>
+    <language>fr</language>
+    <itunes:author>Emtz</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <itunes:image href="https://emilienmartinez.github.io/traffic-jam-podcast/cover.jpg" />
+    <item>
+      <title>Puces, cyberattaques et mémoire de nouvelle génération</title>
+      <description>Donald Trump laisse devenir loi un texte sur les exportations de puces d'IA sans le signer. À Singapour, des fuites de données sont attribuées à des outils d'attaque dopés à l'IA. Nous parlons aussi de la mémoire HBM4E de SK hynix, des alertes de Geoffrey Hinton et d'un test chez Anthropic.
+
+Sources :
+- Trump renonce à signer la loi sur le contrôle des exportations de puces IA et la laisse devenir loi (NBC News) : https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+- Singapour : la police et l'agence de cybersécurité attribuent des fuites de données à des outils d'attaque dopés à l'IA (AsiaOne) : https://www.asiaone.com/singapore/csa-police-ai-data-breaches
+- SK hynix annonce la production en série de la HBM4E, une première selon l'entreprise (The Korea Herald (dépêche Yonhap)) : https://www.koreaherald.com/article/10980844
+- Geoffrey Hinton réclame une régulation de l'IA sur le modèle des médicaments, sur ABC (ABC News) : https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111
+- Anthropic reconnaît avoir testé un module de vérification d'appareil dans Claude Desktop (Startup Fortune) : https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/
+
+Texte et voix produits par intelligence artificielle.
+
+Voix de synthèse : Pocket TTS de Kyutai (CC BY 4.0). La voix d'Émilien est clonée à partir de la sienne, avec son accord.</description>
+      <enclosure url="https://github.com/emilienmartinez/traffic-jam-podcast/releases/download/audio/2026-12-28.mp3" length="3628037" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 19:26:00 +0100</pubDate>
+      <itunes:duration>453</itunes:duration>
+    </item>
+  </channel>
+</rss>
