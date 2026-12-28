@@ -1,0 +1,6 @@
+# Dépôt public : seulement le flux et la pochette. Voix, réglages, textes de travail et essais restent sur la machine
+*
+!.gitignore
+!feed.xml
+!cover.jpg
+!index.html
