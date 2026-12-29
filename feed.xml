@@ -10,6 +10,24 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://emilienmartinez.github.io/traffic-jam-podcast/cover.jpg" />
     <item>
+      <title>Puces sous procès, loi chinoise sur l'IA et deux plateformes en panne</title>
+      <description>À Singapour, une société de cloud est inculpée dans l'affaire des serveurs contenant des puces Nvidia. En Chine, un projet de loi sur l'intelligence artificielle est examiné. Enfin, Springer Nature et Blackboard sont toujours touchés par des incidents de sécurité.
+
+Sources :
+- Singapour : Megaspeed inculpée dans l'affaire des serveurs contenant des puces Nvidia (Reuters (via Investing.com)) : https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264
+- Chine : le projet de loi sur l'intelligence artificielle examiné en première lecture par le Comité permanent de l'APN (Xinhua) : https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html
+- Springer Nature : Nature.com et SpringerLink toujours hors ligne après un incident de cybersécurité (The Next Web) : https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline
+- Blackboard coupée dans le monde entier après un incident de sécurité, universités touchées avant les examens (The Next Web) : https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams
+
+Texte et voix produits par intelligence artificielle.
+
+Voix de synthèse : Pocket TTS de Kyutai (CC BY 4.0). La voix d'Émilien est clonée à partir de la sienne, avec son accord.</description>
+      <enclosure url="https://github.com/emilienmartinez/traffic-jam-podcast/releases/download/audio/2026-12-29.mp3" length="3619482" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 05:13:36 +0100</pubDate>
+      <itunes:duration>452</itunes:duration>
+    </item>
+    <item>
       <title>Puces, cyberattaques et mémoire de nouvelle génération</title>
       <description>Donald Trump laisse devenir loi un texte sur les exportations de puces d'IA sans le signer. À Singapour, des fuites de données sont attribuées à des outils d'attaque dopés à l'IA. Nous parlons aussi de la mémoire HBM4E de SK hynix, des alertes de Geoffrey Hinton et d'un test chez Anthropic.
 
