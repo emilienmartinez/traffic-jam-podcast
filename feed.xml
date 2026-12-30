@@ -3,12 +3,30 @@
   <channel>
     <title>Traffic Jam</title>
     <link>https://emilienmartinez.github.io/traffic-jam-podcast</link>
-    <description>Traffic Jam, c'est l'actualité de la technologie et de l'intelligence artificielle, sans bouchon : chaque jour, Émilien présente l'essentiel en sept à huit minutes et explique ce qu'il faut savoir pour le comprendre. Puces, cybersécurité, robots, grandes entreprises et idées nouvelles : chaque information cite sa source, avec le lien dans la description. Le texte et la voix sont produits par intelligence artificielle ; la voix d'Émilien est clonée à partir de la sienne, avec son accord.</description>
+    <description>Traffic Jam, c'est l'actualité de la technologie et de l'intelligence artificielle, sans bouchon : chaque jour, Baptiste présente l'essentiel en sept à huit minutes et explique ce qu'il faut savoir pour le comprendre. Puces, cybersécurité, robots, grandes entreprises et idées nouvelles : chaque information cite sa source, avec le lien dans la description. Le texte et la voix sont produits par intelligence artificielle : Baptiste est une voix de synthèse.</description>
     <language>fr</language>
     <itunes:author>Emtz</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
     <itunes:image href="https://emilienmartinez.github.io/traffic-jam-podcast/cover.jpg" />
+    <item>
+      <title>Les confidences d'un patron de Meta, les robots de XPeng et le piratage de Gemini</title>
+      <description>Au programme : des propos privés d'Alexandr Wang, de Meta, rapportés par le New York Times, et le pari de XPeng sur les robots humanoïdes. Puis l'intrusion annoncée par Google autour de Gemini, et le retrait du fabricant chinois de mémoire CXMT d'une liste du Pentagone.
+
+Sources :
+- Meta : des propos privés d'Alexandr Wang sur l'IA et l'économie rapportés par le New York Times (TechCrunch) : https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
+- XPeng : son PDG prévoit que les robots humanoïdes seront plus rentables que les voitures (TechCrunch) : https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+- Google annonce le piratage d'un environnement de test contenant le code de Gemini 4 Hydrogen et Gemini 4 Carbon (Next) : https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/
+- États-Unis : le Pentagone retire le fabricant chinois de mémoire CXMT de sa liste 1260H (Next) : https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/
+
+Texte et voix produits par intelligence artificielle.
+
+Voix de synthèse : Voxtral, de Mistral AI. En secours : Pocket TTS de Kyutai (CC BY 4.0), voix de Paul issue du corpus VCTK (CC BY 4.0).</description>
+      <enclosure url="https://github.com/emilienmartinez/traffic-jam-podcast/releases/download/audio/2026-12-30.mp3" length="2769991" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 05:06:52 +0100</pubDate>
+      <itunes:duration>346</itunes:duration>
+    </item>
     <item>
       <title>Puces sous procès, loi chinoise sur l'IA et deux plateformes en panne</title>
       <description>À Singapour, une société de cloud est inculpée dans l'affaire des serveurs contenant des puces Nvidia. En Chine, un projet de loi sur l'intelligence artificielle est examiné. Enfin, Springer Nature et Blackboard sont toujours touchés par des incidents de sécurité.
