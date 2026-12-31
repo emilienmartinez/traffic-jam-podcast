@@ -10,6 +10,26 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://emilienmartinez.github.io/traffic-jam-podcast/cover.jpg" />
     <item>
+      <title>Puces d'OpenAI, données d'Anthropic et robots à domicile</title>
+      <description>Oracle emprunterait des milliards à Broadcom pour des puces d'OpenAI, et Anthropic prolonge la conservation de données. La Corée du Sud lance un plan d'IA de pointe et autorise à raccrocher au nez des agents IA. Translated rachète des milliards de mots traduits, et le robot NEO arrive chez ses premiers clients.
+
+Sources :
+- Oracle emprunterait jusqu'à 15,7 milliards de dollars à Broadcom pour acheter les puces Jalapeño d'OpenAI (CNBC) : https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html
+- Anthropic étend la conservation des données pendant 30 jours à Claude Opus 5.6, y compris pour les clients en « zéro rétention » (The Decoder) : https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/
+- Corée du Sud : feu vert à un plan de 4 645 milliards de wons pour une entreprise d'IA de pointe à contrôle privé (Unite.AI) : https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/
+- Corée du Sud : les agents d'IA qui appellent l'administration peuvent être raccrochés au nez (The Decoder) : https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/
+- L'italien Translated rachète 7,4 milliards de mots de traductions humaines à TAUS pour entraîner son IA Lara (The Next Web) : https://thenextweb.com/news/translated-taus-ai-translation-data
+- 1X commence à livrer son robot humanoïde NEO à des proches et amis de l'entreprise aux États-Unis (Analytics India Magazine) : https://analyticsindiamag.com/ai-news/1x-begins-neo-humanoid-home-deliveries-to-open-developer-rollout-in-2027
+
+Texte et voix produits par intelligence artificielle.
+
+Voix de synthèse : Baptiste, de Voxtral (Mistral AI).</description>
+      <enclosure url="https://github.com/emilienmartinez/traffic-jam-podcast/releases/download/audio/2026-12-31.mp3" length="4105557" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 05:08:30 +0100</pubDate>
+      <itunes:duration>513</itunes:duration>
+    </item>
+    <item>
       <title>Les confidences d'un patron de Meta, les robots de XPeng et le piratage de Gemini</title>
       <description>Au programme : des propos privés d'Alexandr Wang, de Meta, rapportés par le New York Times, et le pari de XPeng sur les robots humanoïdes. Puis l'intrusion annoncée par Google autour de Gemini, et le retrait du fabricant chinois de mémoire CXMT d'une liste du Pentagone.
 
