@@ -10,6 +10,24 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://emilienmartinez.github.io/traffic-jam-podcast/cover.jpg" />
     <item>
+      <title>Cryptographie sous tension, Grok et Claude, robots de Xiaomi et prédictions pour 2027</title>
+      <description>Les autorités américaines précisent quels algorithmes de chiffrement sont menacés par des découvertes de laboratoires d'intelligence artificielle. Selon le New York Times, SpaceX aurait entraîné Grok avec des réponses de Claude. Xiaomi dévoile un modèle pour robots, et Mustafa Suleyman publie ses quinze prédictions pour deux mille vingt-sept.
+
+Sources :
+- Cryptographie menacée par les découvertes de laboratoires d'IA : les autorités américaines précisent les algorithmes visés (Nextgov/FCW) : https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028
+- SpaceX aurait utilisé en secret des modèles d'Anthropic pour entraîner Grok, selon le New York Times (The Decoder) : https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/
+- Xiaomi dévoile Xiaomi-Robotics-2 : ses robots plient 3 294 cartons en 20 heures dans son usine de véhicules électriques (Interesting Engineering) : https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model
+- Mustafa Suleyman (Microsoft AI) publie 15 prédictions pour 2027 et appelle à un ralentissement coordonné de l'IA (Anadolu Ajansı) : https://aa.com.tr/en/world/microsoft-ai-chief-predicts-ai-will-surpass-human-intelligence-by-end-of-2027/4174972
+
+Texte et voix produits par intelligence artificielle.
+
+Voix de synthèse : Baptiste, de Voxtral (Mistral AI).</description>
+      <enclosure url="https://github.com/emilienmartinez/traffic-jam-podcast/releases/download/audio/2027-01-01.mp3" length="3784592" type="audio/mpeg" />
+      <guid isPermaLink="false">2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 05:09:26 +0100</pubDate>
+      <itunes:duration>473</itunes:duration>
+    </item>
+    <item>
       <title>Puces d'OpenAI, données d'Anthropic et robots à domicile</title>
       <description>Oracle emprunterait des milliards à Broadcom pour des puces d'OpenAI, et Anthropic prolonge la conservation de données. La Corée du Sud lance un plan d'IA de pointe et autorise à raccrocher au nez des agents IA. Translated rachète des milliards de mots traduits, et le robot NEO arrive chez ses premiers clients.
 
