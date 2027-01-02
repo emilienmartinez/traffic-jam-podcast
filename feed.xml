@@ -10,6 +10,24 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://emilienmartinez.github.io/traffic-jam-podcast/cover.jpg" />
     <item>
+      <title>Données exposées, sites fermés et intelligence artificielle en deux mille vingt-sept</title>
+      <description>Des titres de conversations Claude transmis par erreur à un prestataire, des sites du ministère de l'Intérieur fermés après une compromission de données, et les prévisions des experts pour l'intelligence artificielle en deux mille vingt-sept. Avec aussi un bug chez OpenAI et un nouveau modèle de River AI.
+
+Sources :
+- Anthropic : des titres de conversations Claude transmis par erreur à une société antifraude pendant deux ans et demi (Clubic) : https://www.clubic.com/actualite-646426-anthropic-a-transmis-par-erreur-des-titres-de-conversations-claude-a-une-societe-antifraude-pendant-deux-ans-et-demi.html
+- France Titres (ex-ANTS) : sites du ministère de l'Intérieur fermés après une compromission de données (Clubic) : https://www.clubic.com/actualite-646414-france-titres-ants-piratage-permis-carte-grise-passeport-sites-fermes-trois-jours.html
+- IA en 2027 : ce que prévoient économistes, chercheurs et analystes sur l'emploi, les robots et les agents (Euronews) : https://fr.euronews.com/2027/01/01/lintelligence-artificielle-en-2027-sept-predictions-dexperts-de-lemploi-aux-robots
+- OpenAI reconnaît un bug de confidentialité dans Codex ; River AI présente River-1-Base (S2PMag) : https://s2pmag.ch/actualite-high-tech-du-1er-janvier-2027-lia-accelere-la-confidentialite-vacille-et-le-ces-se-profile/
+
+Texte et voix produits par intelligence artificielle.
+
+Voix de synthèse : Baptiste, de Voxtral (Mistral AI).</description>
+      <enclosure url="https://github.com/emilienmartinez/traffic-jam-podcast/releases/download/audio/2027-01-02.mp3" length="3839555" type="audio/mpeg" />
+      <guid isPermaLink="false">2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 05:08:31 +0100</pubDate>
+      <itunes:duration>480</itunes:duration>
+    </item>
+    <item>
       <title>Cryptographie sous tension, Grok et Claude, robots de Xiaomi et prédictions pour 2027</title>
       <description>Les autorités américaines précisent quels algorithmes de chiffrement sont menacés par des découvertes de laboratoires d'intelligence artificielle. Selon le New York Times, SpaceX aurait entraîné Grok avec des réponses de Claude. Xiaomi dévoile un modèle pour robots, et Mustafa Suleyman publie ses quinze prédictions pour deux mille vingt-sept.
 
